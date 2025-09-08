@@ -1,7 +1,7 @@
 import keyboard
 import mss
 
-y = 1250
+y = 1250 # Tune ts
 keys = {
     'd': 912,
     'f': 1100,
